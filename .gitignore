@@ -1,0 +1,70 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs, locks, markers, and runtime traces
+*.log
+*.lock
+.*.lock
+.*_done
+*.out
+*.err
+nohup.out
+
+# Datasets, checkpoints, model weights, and evaluation caches
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.jsonl
+*.json
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Large runtime / external directories (anchored to repo root so package submodules like brta_flow/models/ are tracked)
+/data/
+/data_*/
+/models/
+/mt_forward/data*/
+/mt_forward/models/
+/workspace/
+/outputs/
+/external_oracles/
+/figures/
+.cache/
+wandb/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
